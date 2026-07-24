@@ -1,0 +1,55 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram name="Page-1" id="kJ3tZfD0AV_n81iuk3uL">
+    <mxGraphModel dx="1720" dy="1204" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-1" value="Maximise Portfolio Returns&lt;div&gt;Total (r_i * X_i)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="500" y="385" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-17" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#222B5C;" edge="1" parent="1" source="Qo0v9O3IgLXpyK6AHHup-2" target="Qo0v9O3IgLXpyK6AHHup-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-2" value="Average Monthly Returns&lt;div&gt;r_i - Fixed Inputs&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="500" y="480" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-16" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#222B5C;" edge="1" parent="1" source="Qo0v9O3IgLXpyK6AHHup-3" target="Qo0v9O3IgLXpyK6AHHup-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-3" value="Portfolio Weights&lt;div&gt;X_i - Decision Variable&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="280" y="380" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-15" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#222B5C;" edge="1" parent="1" source="Qo0v9O3IgLXpyK6AHHup-4" target="Qo0v9O3IgLXpyK6AHHup-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-4" value="Investment Loss Limits&lt;div&gt;&lt;div&gt;Combined ≤ 15%&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="277.5" y="480" width="155" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-11" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#222B5C;" edge="1" parent="1" source="Qo0v9O3IgLXpyK6AHHup-6" target="Qo0v9O3IgLXpyK6AHHup-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-6" value="Risk Preferences&lt;div&gt;Higher R1 Shares&amp;nbsp;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="70" y="380" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#222B5C;" edge="1" parent="1" source="Qo0v9O3IgLXpyK6AHHup-7" target="Qo0v9O3IgLXpyK6AHHup-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-7" value="Risk&lt;div&gt;R3 ≤ 30%&lt;/div&gt;&lt;div&gt;R2 ≤ 40%&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="277.5" y="280" width="155" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#222B5C;" edge="1" parent="1" source="Qo0v9O3IgLXpyK6AHHup-8" target="Qo0v9O3IgLXpyK6AHHup-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-8" value="Budget&lt;div&gt;100%&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="70" y="280" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#222B5C;" edge="1" parent="1" source="Qo0v9O3IgLXpyK6AHHup-9" target="Qo0v9O3IgLXpyK6AHHup-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qo0v9O3IgLXpyK6AHHup-9" value="Minimum Sector Allocation&lt;div&gt;S1, S3 ≥ 20%&lt;br&gt;S2 ≥ 30%&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="70" y="480" width="150" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
